@@ -13,10 +13,10 @@ export default function Index() {
   const [count, setCount] = useState(0);
   const [total, setTotal] = useState(0);
 
-  function handleAddItem(item) {
-    setCount(count + 1);
-    setTotal(total + item.price);
-  }
+ function handleAddItem(item) {
+  setCount(prev => prev + 1);
+  setTotal(prev => prev + item.price);
+}
 
   function handleClear() {
     setCount(0);
